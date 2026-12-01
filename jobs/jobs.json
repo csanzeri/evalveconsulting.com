@@ -1,13 +1,113 @@
 {
-  "week_of": "2026-11-24",
+  "week_of": "2026-12-01",
   "weeks": [
+    "2026-12-01",
     "2026-11-24",
     "2026-11-17",
-    "2026-11-10",
-    "2026-11-03"
+    "2026-11-10"
   ],
-  "updated": "2026-11-24T12:31:01.530Z",
+  "updated": "2026-12-01T12:31:02.929Z",
   "jobs": [
+    {
+      "title": "Head of Machine Learning",
+      "org": "Playlab",
+      "org_type": "nonprofit",
+      "location": "Remote",
+      "source_url": "https://jobs.ashbyhq.com/playlab/ca5ab1ee-e98e-40ab-b131-56ac41a65088",
+      "posted_date": "2026-11-28",
+      "scope_summary": "Leads the models and measurement under everything educators and students build on Playlab, with a focus on what education needs that frontier models do not provide.",
+      "week_of": "2026-12-01"
+    },
+    {
+      "title": "Principal AI Research Engineer",
+      "org": "Duolingo",
+      "org_type": "edtech",
+      "location": "New York, NY or Pittsburgh, PA",
+      "source_url": "https://careers.duolingo.com/jobs/8962924002?gh_jid=8962924002",
+      "posted_date": "2026-11-25",
+      "scope_summary": "Leads Duolingo's company-wide modeling work, training custom models for tutoring, speech recognition, and personalization.",
+      "week_of": "2026-12-01"
+    },
+    {
+      "title": "Director of AI Programs, Title III Strengthening Institutions Program (SIP), Provost Office",
+      "org": "Mount Saint Mary's University",
+      "org_type": "higher-ed",
+      "location": "Los Angeles, CA",
+      "source_url": "https://msmu.interviewexchange.com/jobofferdetails.jsp?JOBID=207049",
+      "posted_date": "2026-11-24",
+      "scope_summary": "Runs a Title III grant shared with St. Catherine University to build AI literacy, faculty development, and AI governance across both campuses. Limited term through 2031.",
+      "week_of": "2026-12-01"
+    },
+    {
+      "title": "Part-Time AI Learning Experience Specialist",
+      "org": "Penn State",
+      "org_type": "higher-ed",
+      "location": "University Park, PA",
+      "source_url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-AI-Learning-Experience-Specialist_REQ_0000084426-1",
+      "posted_date": "2026-11-24",
+      "scope_summary": "Part-time role, up to 20 hours a week, helping run Penn State's AI Commons: workshops, demos, and hands-on sessions that build AI confidence for faculty, staff, and students. Two openings.",
+      "week_of": "2026-12-01"
+    },
+    {
+      "title": "Staff Applied AI Engineer",
+      "org": "Playlab",
+      "org_type": "nonprofit",
+      "location": "Remote",
+      "source_url": "https://jobs.ashbyhq.com/playlab/1f97053e-2a60-44b4-a946-d2d2a9bcd4af",
+      "posted_date": "2026-11-24",
+      "scope_summary": "Builds the systems that let teachers and students create their own AI apps on Playlab, and makes those apps good for learning.",
+      "week_of": "2026-12-01"
+    },
+    {
+      "title": "Lead AI Learning Designer (ELL)",
+      "org": "Ello",
+      "org_type": "edtech",
+      "location": "San Francisco, CA",
+      "source_url": "https://jobs.ashbyhq.com/ello/da1e8b9c-0fed-424c-b750-0400dc16886f",
+      "posted_date": "2026-11-20",
+      "scope_summary": "Leads learning design for Ello's AI teacher for young English language learners, shaping how the app listens, responds, and teaches kids.",
+      "week_of": "2026-12-01"
+    },
+    {
+      "title": "Program Manager - AI Initiatives",
+      "org": "The University of Texas at Dallas",
+      "org_type": "higher-ed",
+      "location": "Richardson, TX",
+      "source_url": "https://jobs.utdallas.edu/postings/33263",
+      "posted_date": "2026-11-13",
+      "scope_summary": "Day-to-day lead for a federally funded AI project between UT Dallas and Uplift Education, a Texas charter network. Keeps the grant on schedule and connects the partners.",
+      "week_of": "2026-12-01"
+    },
+    {
+      "title": "Teacher of Artificial Intelligence and Robotics Engineering (Anticipated Opening) 2027-2028 School Year",
+      "org": "Morris County Vocational School District",
+      "org_type": "district",
+      "location": "Denville, NJ",
+      "source_url": "https://www.applitrack.com/mcvts/onlineapp/jobpostings/view.asp?AppliTrackJobId=1513",
+      "posted_date": "2026-11-04",
+      "scope_summary": "Full-time, tenure-track high school teacher building and teaching the district's AI and robotics engineering program, starting fall 2027. Needs New Jersey Engineering Technology certification.",
+      "week_of": "2026-12-01"
+    },
+    {
+      "title": "Education Program Specialist- Nittany AI",
+      "org": "Penn State",
+      "org_type": "higher-ed",
+      "location": "University Park, PA",
+      "source_url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Education-Program-Specialist--Nittany-AI_REQ_0000081478-2",
+      "posted_date": "2026-10-30",
+      "scope_summary": "Early-career role on the Nittany AI Alliance team, which runs Penn State's hands-on student AI programs. Funded for one year.",
+      "week_of": "2026-12-01"
+    },
+    {
+      "title": "Teacher - CTE Computers-AI @ Fairfield-Suisun Adult School (2026/27 School Year)",
+      "org": "Fairfield-Suisun Unified School District",
+      "org_type": "district",
+      "location": "Fairfield, CA",
+      "source_url": "https://www.edjoin.org/Home/JobPosting/2289463",
+      "posted_date": "2026-10-27",
+      "scope_summary": "Part-time evening CTE teaching position in computers and AI at the district's adult school, about five hours a week.",
+      "week_of": "2026-12-01"
+    },
     {
       "title": "AI-Focused Instructional Designers (2 positions)",
       "org": "Purdue University Fort Wayne, Center for the Enhancement of Learning and Teaching",
@@ -307,86 +407,6 @@
       "posted_date": null,
       "scope_summary": "Helps lead the service center's AI program, running its online AI training platforms and professional learning modules, managing AI grant budgets, and advising superintendents and school boards on AI adoption.",
       "week_of": "2026-11-10"
-    },
-    {
-      "title": "Senior Director, AI Strategy and Innovation",
-      "org": "KIPP Foundation (posted via KIPP NYC Public Schools)",
-      "org_type": "nonprofit",
-      "location": "New York, NY",
-      "source_url": "https://www.topschooljobs.org/job/2494755/senior-director-ai-strategy-and-innovation/",
-      "posted_date": "2026-10-29",
-      "scope_summary": "Sets KIPP's multi-year AI strategy across its network, leads the AI pilot group and how pilots are measured, and makes the final recommendation on AI vendors and uses.",
-      "week_of": "2026-11-03"
-    },
-    {
-      "title": "Senior Search & AI Discoverability Engineer (12-month contract)",
-      "org": "Khan Academy",
-      "org_type": "nonprofit",
-      "location": "Remote",
-      "source_url": "https://job-boards.greenhouse.io/khanacademy/jobs/8332311",
-      "posted_date": "2026-10-28",
-      "scope_summary": "Contract engineering role on making Khan Academy's learning content easier to find through search and AI tools.",
-      "week_of": "2026-11-03"
-    },
-    {
-      "title": "AI Literacy Specialist",
-      "org": "Marist University",
-      "org_type": "higher-ed",
-      "location": "Poughkeepsie, NY",
-      "source_url": "https://jobs.chronicle.com/job/38056133/ai-literacy-specialist/",
-      "posted_date": "2026-10-26",
-      "scope_summary": "Builds a campuswide AI learning program, with training, use-case consulting and resources tailored separately for faculty, staff and students.",
-      "week_of": "2026-11-03"
-    },
-    {
-      "title": "Chief Technology Officer",
-      "org": "Abraham Joshua Heschel School",
-      "org_type": "district",
-      "location": "New York, NY",
-      "source_url": "https://www.topschooljobs.org/job/2494978/chief-technology-officer/",
-      "posted_date": "2026-10-26",
-      "scope_summary": "First CTO at a nursery through grade 12 independent school, building a schoolwide technology strategy that pulls together AI work, cybersecurity, data and educational technology.",
-      "week_of": "2026-11-03"
-    },
-    {
-      "title": "AI Engineer, Marketing",
-      "org": "Instructure",
-      "org_type": "edtech",
-      "location": "Remote",
-      "source_url": "https://jobs.ashbyhq.com/instructure/09dbdc35-5e01-4131-b95f-1d8298f0e8e9",
-      "posted_date": "2026-10-22",
-      "scope_summary": "Builds AI tools and automations for the marketing team at the company behind the Canvas learning platform.",
-      "week_of": "2026-11-03"
-    },
-    {
-      "title": "Career Technical Education (CTE) Teacher: Artificial Intelligence (A.I.) Instructor",
-      "org": "California Advancing Pathways for Students",
-      "org_type": "district",
-      "location": "Bellflower, CA",
-      "source_url": "https://www.edjoin.org/Home/JobPosting/2288355",
-      "posted_date": "2026-10-22",
-      "scope_summary": "Part-time evening role teaching a two-course high school AI pathway, from machine learning and prompt engineering to ethics, ending in student AI for Good capstone projects.",
-      "week_of": "2026-11-03"
-    },
-    {
-      "title": "Summer 2027: AI Scientist Intern",
-      "org": "Amplify",
-      "org_type": "edtech",
-      "location": "Remote",
-      "source_url": "https://jobs.ashbyhq.com/amplify/bb45b7f6-dd7e-40e5-84e6-52e21650a7b8",
-      "posted_date": "2026-10-19",
-      "scope_summary": "Summer 2027 remote internship as an AI scientist at a K-12 curriculum and assessment company.",
-      "week_of": "2026-11-03"
-    },
-    {
-      "title": "Emerging Technology Specialist",
-      "org": "Educational Service Center of Central Ohio",
-      "org_type": "roe-esa",
-      "location": "Columbus, OH",
-      "source_url": "http://www.applitrack.com/duesc/OnlineApp/JobPostings/view.asp?AppliTrackJobId=24302",
-      "posted_date": "2026-10-12",
-      "scope_summary": "Helps member districts build AI readiness plans, governance and responsible-use guidelines, evaluate AI tools, and run AI literacy professional learning.",
-      "week_of": "2026-11-03"
     }
   ]
 }

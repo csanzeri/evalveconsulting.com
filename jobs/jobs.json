@@ -1,13 +1,93 @@
 {
-  "week_of": "2026-12-01",
+  "week_of": "2026-12-08",
   "weeks": [
+    "2026-12-08",
     "2026-12-01",
     "2026-11-24",
-    "2026-11-17",
-    "2026-11-10"
+    "2026-11-17"
   ],
-  "updated": "2026-12-01T12:31:02.929Z",
+  "updated": "2026-12-08T12:30:37.452Z",
   "jobs": [
+    {
+      "title": "Associate or Full Professor of Data Science - AI for Special Education and Accessibility",
+      "org": "Old Dominion University",
+      "org_type": "higher-ed",
+      "location": "Norfolk, VA",
+      "source_url": "https://jobs.odu.edu/postings/27684",
+      "posted_date": "2026-12-04",
+      "scope_summary": "Tenured faculty role building a research program that applies data science and AI to learning differences, neurodevelopmental conditions, and accessibility. Part of a two-person cluster hire on AI and special education.",
+      "week_of": "2026-12-08"
+    },
+    {
+      "title": "Coordinator of Digital and AI Literacy",
+      "org": "Berkshire Community College",
+      "org_type": "higher-ed",
+      "location": "Pittsfield, MA",
+      "source_url": "https://berkshirecc.interviewexchange.com/jobofferdetails.jsp?JOBID=207263",
+      "posted_date": "2026-12-04",
+      "scope_summary": "Works with faculty in every division to build professional development on digital and AI literacy and embed it in courses. Grant funded for up to five years, start by mid-March 2027.",
+      "week_of": "2026-12-08"
+    },
+    {
+      "title": "Staff Product Manager, Conversational AI",
+      "org": "Duolingo",
+      "org_type": "edtech",
+      "location": "New York, NY; Pittsburgh, PA",
+      "source_url": "https://careers.duolingo.com/jobs/8973067002?gh_jid=8973067002",
+      "posted_date": "2026-12-04",
+      "scope_summary": "Staff-level product manager for Duolingo's conversational AI learning features, based in New York or Pittsburgh.",
+      "week_of": "2026-12-08"
+    },
+    {
+      "title": "Assistant/Associate Professor of Artificial Intelligence and Computer Science and Program Director for the Center for AI Education",
+      "org": "Felician University",
+      "org_type": "higher-ed",
+      "location": "Lodi, NJ",
+      "source_url": "https://felician.edu/about-felician-university/careers-at-felician/",
+      "posted_date": "2026-12-03",
+      "scope_summary": "Teaches AI and computer science and directs the Center for AI Education, overseeing AI degrees, certificates, and micro-credentials and mentoring adjunct faculty.",
+      "week_of": "2026-12-08"
+    },
+    {
+      "title": "Launch AI Project Manager for Artificial Intelligence in Higher Education",
+      "org": "DePauw University",
+      "org_type": "higher-ed",
+      "location": "Greencastle, IN",
+      "source_url": "https://depauw.wd5.myworkdayjobs.com/DePauw_University/job/DePauw-University-Main-Campus---Greencastle-IN/Launch-AI-Project-Manager-for-Artificial-Intelligence-in-Higher-Education_JR100763",
+      "posted_date": "2026-12-03",
+      "scope_summary": "Leads Launch AI, DePauw's three-year, grant-funded campus initiative on how students learn, experiment, and work responsibly with AI.",
+      "week_of": "2026-12-08"
+    },
+    {
+      "title": "Cross-Campus AI Operations Manager",
+      "org": "St. Catherine University",
+      "org_type": "higher-ed",
+      "location": "St. Paul, MN",
+      "source_url": "https://stcatherine.peopleadmin.com/postings/11284",
+      "posted_date": "2026-12-02",
+      "scope_summary": "Runs St. Kate's side of a five-year federal Title III grant on AI: a shared AI literacy credential, a proposed AI minor, campus AI governance, and a faculty community of practice.",
+      "week_of": "2026-12-08"
+    },
+    {
+      "title": "Associate or Full Professor of Electrical and Computer Engineering - AI and Sensing for Special Education (Tenured; Centennial Cluster Hire)",
+      "org": "Old Dominion University",
+      "org_type": "higher-ed",
+      "location": "Norfolk, VA",
+      "source_url": "https://jobs.odu.edu/postings/27667",
+      "posted_date": "2026-11-30",
+      "scope_summary": "Tenured engineering faculty role building research on AI and sensing tools for special education and accessibility, recruited alongside the Data Science hire.",
+      "week_of": "2026-12-08"
+    },
+    {
+      "title": "Principal AI Software Engineer, Platform",
+      "org": "Brightwheel",
+      "org_type": "edtech",
+      "location": "Remote (US)",
+      "source_url": "https://jobs.ashbyhq.com/brightwheel/7ef0532b-77fd-4f79-a6d5-360cc4273f41",
+      "posted_date": "2026-11-18",
+      "scope_summary": "Senior engineer who sets direction for the platform that lets Brightwheel staff hand work to AI agents safely, so changes reach early childhood teachers and families faster without lowering quality.",
+      "week_of": "2026-12-08"
+    },
     {
       "title": "Head of Machine Learning",
       "org": "Playlab",
@@ -297,116 +377,6 @@
       "posted_date": "2026-10-12",
       "scope_summary": "An entry point for new PhDs: prototype AI solutions to Duolingo's hardest learning problems, test what they return, and ship the ones that work to millions of learners.",
       "week_of": "2026-11-17"
-    },
-    {
-      "title": "AI Initiatives Librarian",
-      "org": "University of Miami",
-      "org_type": "higher-ed",
-      "location": "Coral Gables, FL",
-      "source_url": "https://careers.miami.edu/us/en/job/R100102903/AI-Initiatives-Libraria-Librarian-Asst-Professor-Librarian-Assoc-Professor",
-      "posted_date": "2026-11-06",
-      "scope_summary": "Sets the libraries' AI roadmap, runs AI literacy programming for students, faculty and staff, and evaluates new AI tools with an eye on ethics, privacy and accessibility.",
-      "week_of": "2026-11-10"
-    },
-    {
-      "title": "Staff AI Research Engineer",
-      "org": "Duolingo",
-      "org_type": "edtech",
-      "location": "New York, NY or Pittsburgh, PA",
-      "source_url": "https://careers.duolingo.com/jobs/8932683002?gh_jid=8932683002",
-      "posted_date": "2026-11-05",
-      "scope_summary": "A senior research engineer on the Speech team, training the models that understand how non-native speakers talk, for features like Video Call.",
-      "week_of": "2026-11-10"
-    },
-    {
-      "title": "Associate Director, Data Analytics & AI-IT Administration",
-      "org": "The College of New Jersey",
-      "org_type": "higher-ed",
-      "location": "Ewing, NJ",
-      "source_url": "https://jobs.chronicle.com/job/38060375/associate-director-data-analytics-and-ai-it-administration/",
-      "posted_date": "2026-11-03",
-      "scope_summary": "Builds and pilots AI-enabled analytics and supports the college's AI governance work, including vendor AI risk reviews, an approved AI tool catalog, and FERPA guardrails.",
-      "week_of": "2026-11-10"
-    },
-    {
-      "title": "Program Manager, Data Science Core & GenAI Studio",
-      "org": "College Board",
-      "org_type": "nonprofit",
-      "location": "Remote",
-      "source_url": "https://collegeboard.wd1.myworkdayjobs.com/en-US/Careers/job/Remote---USA/Program-Manager--Data-Science-Core---GenAI-Studio_REQ002989",
-      "posted_date": "2026-11-01",
-      "scope_summary": "Keeps College Board's data science and generative AI projects on track, managing roadmaps, priorities and risks across both teams.",
-      "week_of": "2026-11-10"
-    },
-    {
-      "title": "Senior AI Solutions Engineer",
-      "org": "Miami University",
-      "org_type": "higher-ed",
-      "location": "Oxford, OH",
-      "source_url": "https://miamioh.wd5.myworkdayjobs.com/en-US/miamioh-staff/job/Oxford-Campus/Senior-AI-Solutions-Engineer_JR105009",
-      "posted_date": "2026-10-20",
-      "scope_summary": "Runs the university's shared AI services and helps academic and administrative units take AI ideas from pilot to something that lasts.",
-      "week_of": "2026-11-10"
-    },
-    {
-      "title": "Director, Carey AI Services (Carey Business School)",
-      "org": "Johns Hopkins University",
-      "org_type": "higher-ed",
-      "location": "Baltimore, MD",
-      "source_url": "https://hiring.jhu.edu/careers/job/1133916373793?hl=en_US&domain=jhu.edu",
-      "posted_date": "2026-10-16",
-      "scope_summary": "Leads the Carey Business School's new AI function, turning leadership priorities into a set of pilots and production tools, and hires a small team to deliver them.",
-      "week_of": "2026-11-10"
-    },
-    {
-      "title": "Carey AI Business Process Analyst (Carey Business School)",
-      "org": "Johns Hopkins University",
-      "org_type": "higher-ed",
-      "location": "Baltimore, MD",
-      "source_url": "https://hiring.jhu.edu/careers/job/1133916332536?hl=en_US&domain=jhu.edu",
-      "posted_date": "2026-10-14",
-      "scope_summary": "Works with Carey departments like admissions and career services, maps how the work gets done, finds where AI or better process helps, and stays through the pilot and into adoption.",
-      "week_of": "2026-11-10"
-    },
-    {
-      "title": "Senior Product Manager, AI Initiatives",
-      "org": "Imagine Learning",
-      "org_type": "edtech",
-      "location": "Remote",
-      "source_url": "https://www.edtech.com/jobs/senior-product-manager-ai-initiatives-72042",
-      "posted_date": "2026-10-14",
-      "scope_summary": "Leads development of AI and machine learning products for Imagine Learning's K-12 curriculum.",
-      "week_of": "2026-11-10"
-    },
-    {
-      "title": "Executive Director, AI Institute",
-      "org": "Indiana Tech",
-      "org_type": "higher-ed",
-      "location": "Fort Wayne, IN",
-      "source_url": "https://www.paycomonline.net/v4/ats/web.php/portal/9B7DD7DDF4B46DE388E0D590C86BBE1D/jobs/282551",
-      "posted_date": "2026-10-06",
-      "scope_summary": "Builds and runs the university's AI Institute, moving faculty, staff and students from AI awareness to hands-on curriculum redesign.",
-      "week_of": "2026-11-10"
-    },
-    {
-      "title": "AI Product Manager",
-      "org": "Success Academy Charter Schools",
-      "org_type": "district",
-      "location": "New York, NY",
-      "source_url": "https://job-boards.greenhouse.io/successacademycharterschool/jobs/5433505008",
-      "posted_date": "2026-10-05",
-      "scope_summary": "Owns the generative AI tools Success Academy builds for its network of 57+ charter schools, from deciding what to build through shipping it and measuring whether it works.",
-      "week_of": "2026-11-10"
-    },
-    {
-      "title": "Assistant Director of AI and Innovation",
-      "org": "Texas ESC Region 16",
-      "org_type": "roe-esa",
-      "location": "Amarillo, TX",
-      "source_url": "https://www.wearedevelopers.com/en/jobs/ext/6379056/assistant-director-of-ai-and-innovation",
-      "posted_date": null,
-      "scope_summary": "Helps lead the service center's AI program, running its online AI training platforms and professional learning modules, managing AI grant budgets, and advising superintendents and school boards on AI adoption.",
-      "week_of": "2026-11-10"
     }
   ]
 }

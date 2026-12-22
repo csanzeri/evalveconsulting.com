@@ -1,13 +1,103 @@
 {
-  "week_of": "2026-12-15",
+  "week_of": "2026-12-22",
   "weeks": [
+    "2026-12-22",
     "2026-12-15",
     "2026-12-08",
-    "2026-12-01",
-    "2026-11-24"
+    "2026-12-01"
   ],
-  "updated": "2026-12-15T12:30:23.506Z",
+  "updated": "2026-12-22T12:30:23.803Z",
   "jobs": [
+    {
+      "title": "Instructional Designer - AI Integration and Educational Experience Design (Full-Time/Grant-Funded)",
+      "org": "Del Mar College",
+      "org_type": "higher-ed",
+      "location": "Corpus Christi, TX",
+      "source_url": "https://dmcjobs.delmar.edu/postings/37796",
+      "posted_date": "2026-12-17",
+      "scope_summary": "Works one on one with faculty to build AI and proven teaching practices into courses, assignments, and assessments. Runs workshops on teaching students to use AI well and ethically.",
+      "week_of": "2026-12-22"
+    },
+    {
+      "title": "Instructional Designer / Faculty AI-Integration Specialist",
+      "org": "Marshall University",
+      "org_type": "higher-ed",
+      "location": "Huntington, WV",
+      "source_url": "https://marshall.peopleadmin.com/postings/33686",
+      "posted_date": "2026-12-17",
+      "scope_summary": "Trains faculty at Marshall and Mountwest Community and Technical College to design skills-based courses and use AI tools responsibly in their teaching. Grant funded.",
+      "week_of": "2026-12-22"
+    },
+    {
+      "title": "Curriculum Content Developer",
+      "org": "CodeAI (formerly Code.org)",
+      "org_type": "nonprofit",
+      "location": "Remote or Seattle, WA",
+      "source_url": "https://job-boards.greenhouse.io/codeorg/jobs/4764269005",
+      "posted_date": "2026-12-16",
+      "scope_summary": "Writes computer science and AI curriculum for grades 6 to 12 that teachers use in their classrooms.",
+      "week_of": "2026-12-22"
+    },
+    {
+      "title": "Lead, Professional Learning",
+      "org": "The AI Education Project (aiEDU)",
+      "org_type": "nonprofit",
+      "location": "Remote (US)",
+      "source_url": "https://job-boards.greenhouse.io/aiedu/jobs/5329451007",
+      "posted_date": "2026-12-16",
+      "scope_summary": "Designs and leads AI readiness workshops and multi-session series for teachers, school leaders, and district leaders, online and in person. About half building the materials, half running the sessions.",
+      "week_of": "2026-12-22"
+    },
+    {
+      "title": "AI Curriculum Coordinator--Grants Funded Position",
+      "org": "Fairleigh Dickinson University",
+      "org_type": "higher-ed",
+      "location": "Teaneck, NJ",
+      "source_url": "https://jobs.chronicle.com/job/38078390/ai-curriculum-coordinator-grants-funded-position/",
+      "posted_date": "2026-12-14",
+      "scope_summary": "Works with faculty to build AI skills and ethical AI practice into courses and credential pathways for FDU's grant-funded AI Innovation Hub. Runs faculty development and builds reusable curriculum materials.",
+      "week_of": "2026-12-22"
+    },
+    {
+      "title": "Learning Architect",
+      "org": "CodePath",
+      "org_type": "nonprofit",
+      "location": "Remote (US)",
+      "source_url": "https://job-boards.greenhouse.io/codepath/jobs/5322306007",
+      "posted_date": "2026-12-10",
+      "scope_summary": "Turns CodePath's AI skills framework into assessments and personalized learning, starting with its AI fluency courses. Also sets how instructors and partner faculty get trained to teach them.",
+      "week_of": "2026-12-22"
+    },
+    {
+      "title": "Assistant General Counsel, Privacy, Technology & AI",
+      "org": "Amplify",
+      "org_type": "edtech",
+      "location": "Brooklyn, NY (hybrid; also Remote NY or DC)",
+      "source_url": "https://jobs.ashbyhq.com/amplify/33ff1943-27dd-44ae-b795-2dc3baae7cc8",
+      "posted_date": "2026-12-07",
+      "scope_summary": "Runs Amplify's privacy program and its AI governance work, including AI impact reviews of products and vendor terms. Also negotiates the student data privacy agreements Amplify signs with states and districts.",
+      "week_of": "2026-12-22"
+    },
+    {
+      "title": "AI Engineer",
+      "org": "Knowunity",
+      "org_type": "edtech",
+      "location": "Berlin, Germany (on site)",
+      "source_url": "https://jobs.ashbyhq.com/knowunity/7247393d-ed7b-4deb-b9a2-858d2a1a2139",
+      "posted_date": "2026-12-02",
+      "scope_summary": "Builds the AI behind Knowie, the app's study companion for school students. The work covers tracking what each student knows, adaptive practice, and study plans built around exam dates.",
+      "week_of": "2026-12-22"
+    },
+    {
+      "title": "Senior Full Stack Engineer, Content Agents",
+      "org": "Kiddom",
+      "org_type": "edtech",
+      "location": "San Francisco, CA (hybrid)",
+      "source_url": "https://jobs.ashbyhq.com/kiddom/889419f7-2566-4c5c-801a-c76610ee2c89",
+      "posted_date": "2026-11-16",
+      "scope_summary": "Builds AI agents and workflows that help Kiddom create, edit, and quality-check K-12 curriculum at scale. Works across frontend, backend, data, and AI with the curriculum team.",
+      "week_of": "2026-12-22"
+    },
     {
       "title": "Senior Applied AI Engineer",
       "org": "Kira Learning",
@@ -237,96 +327,6 @@
       "posted_date": "2026-10-27",
       "scope_summary": "Part-time evening CTE teaching position in computers and AI at the district's adult school, about five hours a week.",
       "week_of": "2026-12-01"
-    },
-    {
-      "title": "AI-Focused Instructional Designers (2 positions)",
-      "org": "Purdue University Fort Wayne, Center for the Enhancement of Learning and Teaching",
-      "org_type": "higher-ed",
-      "location": "Fort Wayne, IN",
-      "source_url": "https://jobs.chronicle.com/job/38068801/ai-focused-instructional-designers/",
-      "posted_date": "2026-11-19",
-      "scope_summary": "Two grant-funded designers who run AI-focused faculty learning communities, co-build student AI literacy programming, and review research on AI in higher education for the campus AI initiative.",
-      "week_of": "2026-11-24"
-    },
-    {
-      "title": "Director, AI, Data & Systems (Academics & Teachers)",
-      "org": "Aspire Public Schools",
-      "org_type": "district",
-      "location": "Oakland, CA",
-      "source_url": "https://jobs.jobvite.com/aspirepublicschools/job/oOC7AfwR",
-      "posted_date": "2026-11-19",
-      "scope_summary": "Leads a three-person team that uses AI and better data systems to give teachers, coaches and curriculum leaders their time back, across tools like iReady, mClass and CAASPP.",
-      "week_of": "2026-11-24"
-    },
-    {
-      "title": "Senior Director, AI, Data & Systems Enablement",
-      "org": "Aspire Public Schools",
-      "org_type": "district",
-      "location": "Oakland, CA",
-      "source_url": "https://jobs.jobvite.com/aspirepublicschools/job/oMC7AfwP",
-      "posted_date": "2026-11-19",
-      "scope_summary": "Sets the shared standards, AI policy and training for Aspire NorCal's new AI, Data & Systems team, which serves 22 schools and about 10,000 students.",
-      "week_of": "2026-11-24"
-    },
-    {
-      "title": "Project Director, Title III - AI (Superintelligence) Learning & Innovation Hub",
-      "org": "Middlesex Community College",
-      "org_type": "higher-ed",
-      "location": "Bedford, MA",
-      "source_url": "https://middlesex.interviewexchange.com/jobofferdetails.jsp?JOBID=206880",
-      "posted_date": "2026-11-18",
-      "scope_summary": "Runs a five-year, $3 million federal grant to build AI literacy into college programs and roll out AI tutoring and advising that help students finish.",
-      "week_of": "2026-11-24"
-    },
-    {
-      "title": "Software Engineer, Teacher Experience",
-      "org": "CodeAI (formerly Code.org)",
-      "org_type": "nonprofit",
-      "location": "Remote or Seattle, WA",
-      "source_url": "https://job-boards.greenhouse.io/codeorg/jobs/4753719005",
-      "posted_date": "2026-11-18",
-      "scope_summary": "Builds the tools teachers use every day to teach computer science and AI with CodeAI's K-12 curriculum.",
-      "week_of": "2026-11-24"
-    },
-    {
-      "title": "Coordinator, AI Leaders of Tomorrow",
-      "org": "University of Notre Dame",
-      "org_type": "higher-ed",
-      "location": "Notre Dame, IN",
-      "source_url": "https://jobs.smartrecruiters.com/UniversityOfNotreDame/3743990016700007-coordinator-ai-leaders-of-tomorrow",
-      "posted_date": "2026-11-09",
-      "scope_summary": "Runs the day-to-day operations of a program that pairs student fellows with regional companies on applied AI projects.",
-      "week_of": "2026-11-24"
-    },
-    {
-      "title": "AI Research Intern (PhD)",
-      "org": "Duolingo",
-      "org_type": "edtech",
-      "location": "New York, NY; Pittsburgh, PA",
-      "source_url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
-      "posted_date": "2026-11-06",
-      "scope_summary": "A PhD intern who prototypes and tests AI models on Duolingo's learner data to build new product features.",
-      "week_of": "2026-11-24"
-    },
-    {
-      "title": "Postdoctoral Associate for AI Education in the Disciplines",
-      "org": "Cornell University",
-      "org_type": "higher-ed",
-      "location": "Ithaca, NY",
-      "source_url": "https://apps.hr.cornell.edu/recruiting/facultyview.cfm?posting_id=_JOB_POSTING-3-112238",
-      "posted_date": "2026-11-04",
-      "scope_summary": "One of 6 to 10 postdocs who work with faculty teams to redesign courses for AI and study what it does to student learning.",
-      "week_of": "2026-11-24"
-    },
-    {
-      "title": "Director for the center of Rural AI Integration",
-      "org": "Snow College",
-      "org_type": "higher-ed",
-      "location": "Ephraim, UT",
-      "source_url": "https://www.schooljobs.com/careers/snowcollege/jobs/5538663/director-for-the-center-of-rural-ai-integration",
-      "posted_date": "2026-11-03",
-      "scope_summary": "Leads a new five-year center that grows AI literacy across the college and takes AI training out to rural schools, employers and communities.",
-      "week_of": "2026-11-24"
     }
   ]
 }
